@@ -3,7 +3,7 @@
 An interactive dashboard analyzing travel booking performance, profitability, customer satisfaction, and destination trends across **2024–2026**.
 
 ## Dashboard Preview
-![Travel & Tourism Dashboard](travel-dashboard.jpg)
+![Travel & Tourism Dashboard](travel-dashboard.jpeg)
 
 ## Key Metrics Highlighted
 - **Total Profit:** ₹180M
